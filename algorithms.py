@@ -264,3 +264,5 @@ class SearchTechniques:
 # Algorithms optimized
 
 # BFS loaded
+
+# DFS loaded
