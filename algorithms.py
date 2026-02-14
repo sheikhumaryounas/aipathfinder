@@ -262,3 +262,5 @@ class SearchTechniques:
 # Basic search strategies loaded
 
 # Algorithms optimized
+
+# BFS loaded
