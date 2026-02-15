@@ -268,3 +268,5 @@ class SearchTechniques:
 # DFS loaded
 
 # UCS loaded
+
+# Bi-directional loaded
