@@ -266,3 +266,5 @@ class SearchTechniques:
 # BFS loaded
 
 # DFS loaded
+
+# UCS loaded
