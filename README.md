@@ -11,3 +11,6 @@ Run `pip install -r requirements.txt`
 - BFS, DFS
 - Dijkstra (UCS)
 - Bi-directional
+
+## Usage
+Run main.py to start visualization
