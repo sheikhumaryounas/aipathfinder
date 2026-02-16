@@ -6,3 +6,8 @@
 
 ## Installation
 Run `pip install -r requirements.txt`
+
+## Algorithms
+- BFS, DFS
+- Dijkstra (UCS)
+- Bi-directional
