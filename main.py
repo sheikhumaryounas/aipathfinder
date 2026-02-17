@@ -45,3 +45,5 @@ if __name__ == "__main__":
 # Ready for release
 
 # UI ready
+
+# Release 1.0
